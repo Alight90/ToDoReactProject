@@ -19,7 +19,7 @@ setTask(evt.target.value)
     return(
     <ListItem>
         <form onSubmit={handleSubmit}>
-<TextField id="outlined-basic" label="Task" variant="outlined" onChange={textChange} value={task}
+<TextField id="outlined-basic" label="Task" variant="outlined" onChange={textChange} value={task} sx={{ width: "330px" }}
 slotProps={{
     input:{
         endAdornment:( <InputAdornment position="end">

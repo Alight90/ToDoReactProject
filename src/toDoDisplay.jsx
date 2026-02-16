@@ -50,7 +50,10 @@ const removeToDo = (id)=>{
  <Typography variant="h2" component="h1" sx={{ flexGrow: 1 }}>
             ToDos List
           </Typography>
-  <List sx={{ width: '100%', maxWidth: 360, bgcolor: 'background.paper' }}>
+  <List sx={{ width: '100%', maxWidth: 360, bgcolor: 'background.paper',display: "flex",
+    flexDirection: "column",
+    alignItems: "center"
+ }}>
       {toDo.map((toDo)=>(
     <ToDoItem toDo={toDo}  removeToDo={()=>removeToDo(toDo.id)} complete={()=>handleToggle(toDo.id)} key={toDo.id} />
  ))}
